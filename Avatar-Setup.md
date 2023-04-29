@@ -1,5 +1,3 @@
-# Avatar Setup
-
 ## Automatic Setup
 
 ### 1. Import the provided .unitypackage file to an existing avatar project with VRCSDK3.0.
