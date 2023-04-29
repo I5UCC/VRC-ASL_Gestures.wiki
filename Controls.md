@@ -1,5 +1,3 @@
-# Controls
-
 ### For index users (WITH VRCThumbParams): <br/>
 
 | Base | Thumb Position | Result |
