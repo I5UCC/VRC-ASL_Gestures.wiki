@@ -54,7 +54,7 @@
 | RockNRoll | A Button | W-Hand |
 | RockNRoll | B Button | Y-Hand |
 | RockNRoll | Thumbstick | F-Hand |
-| ThumbsUp | Not touching | Trigger(G-Hand) |
+| ThumbsUp | Not touching | Trigger(Open A->G-Hand) |
 
 ### For Oculus users (WITHOUT VRCThumbParams):
 
