@@ -34,7 +34,7 @@
 | OffHandClosedFist+Neutral | Claw Hand |
 | OffHandClosedFist+RnR | IRLY Hand |
 
-### For Oculus users (WITH VRCThumbParams): <br/>
+### For Oculus users (WITH VRCThumbParams) ***EXPERIMENTAL***: <br/>
 
 | Base | Thumb Position | Result |
 | --- | --- | --- |
