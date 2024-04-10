@@ -1,4 +1,4 @@
-### For index users (WITH VRCThumbParams): <br/>
+### For index users (WITH VRCThumbParams, ***RECOMMENDED***): <br/>
 
 | Base | Thumb Position | Result |
 | --- | --- | --- |
@@ -34,7 +34,22 @@
 | OffHandClosedFist+Neutral | Claw Hand |
 | OffHandClosedFist+RnR | IRLY Hand |
 
-### For Oculus users (WITH VRCThumbParams) ***EXPERIMENTAL***: <br/>
+### For Oculus users (WITHOUT VRCThumbParams, ***RECOMMENDED***):
+
+Basically, you make a gesture on your dominant hand and do a "RockNRoll"(Y-Hand here) on your support hand, it locks a specific gesture to your dominant hand and replaces the Y Hand animation with the new one. Additionally you can close your fist(TRIGGER NEEDS TO BE PUSHED IN COMPLETELY) to give it another animation.
+
+VRC Gesture Alias | Base <br/>(Gesture on Dominant Hand) | Combo1 <br/>(Base/Combo2+Support-Y-Hand) | Combo2 <br/>(Combo1+Support-ClosedFist) |
+| --- | --- | --- | --- |
+| Neutral | Neutral | Claw-Hand | Flat-B(Bent) |
+| Fist | S-Hand | Flat_O-Hand | K-Hand |
+| HandOpen | 5-Hand | Open-8-Hand | Open-8-Hand |
+| fingerpoint | D-Hand | X Hand | G-Hand |
+| Victory | V-Hand | R Hand | U-Hand |
+| RockNRoll | Y-Hand | Y Hand | RockNRoll |
+| HandGun | L-Hand | F Hand | W-Hand |
+| ThumbsUp | Open-A-Hand| I Hand | E-Hand |
+
+### For Oculus users (WITH VRCThumbParams, ***EXPERIMENTAL***) : <br/>
 
 | Base | Thumb Position | Result |
 | --- | --- | --- |
@@ -56,17 +71,4 @@
 | RockNRoll | Thumbstick | F-Hand |
 | ThumbsUp | Not touching | Trigger(Open A->G-Hand) |
 
-### For Oculus users (WITHOUT VRCThumbParams):
 
-Basically, you make a gesture on your dominant hand and do a "RockNRoll"(Y-Hand here) on your support hand, it locks a specific gesture to your dominant hand and replaces the Y Hand animation with the new one. Additionally you can close your fist(TRIGGER NEEDS TO BE PUSHED IN COMPLETELY) to give it another animation.
-
-VRC Gesture Alias | Base <br/>(Gesture on Dominant Hand) | Combo1 <br/>(Base/Combo2+Support-Y-Hand) | Combo2 <br/>(Combo1+Support-ClosedFist) |
-| --- | --- | --- | --- |
-| Neutral | Neutral | Claw-Hand | Flat-B(Bent) |
-| Fist | S-Hand | Flat_O-Hand | K-Hand |
-| HandOpen | 5-Hand | Open-8-Hand | Open-8-Hand |
-| fingerpoint | D-Hand | X Hand | G-Hand |
-| Victory | V-Hand | R Hand | U-Hand |
-| RockNRoll | Y-Hand | Y Hand | RockNRoll |
-| HandGun | L-Hand | F Hand | W-Hand |
-| ThumbsUp | Open-A-Hand| I Hand | E-Hand |
